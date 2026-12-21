@@ -1,0 +1,36 @@
+{
+ "name": "Ottoman",
+ "trade": "Restaurant",
+ "town": "Ipswich",
+ "phone": "01473 716007",
+ "email": "ottomanrestaurantipswich@gmail.com",
+ "address": "482 Woodbridge Road IP4 4PS",
+ "tagline": "Authentic Turkish cuisine in Ipswich",
+ "intro": "Traditional dishes from Anatolia. Book a table, or call to order for collection. Free car parking behind the restaurant.",
+ "about": "From our warm and deep, traditional décor, to our friendly, welcoming atmosphere, at Ottoman we create a uniquely relaxed and personal dining experience, allowing you to sit back, and let the tastes transport you across the world in tranquillity and comfort.",
+ "accent": "#8b1e1e",
+ "services": [
+  {
+   "title": "Eat in",
+   "text": "A relaxed, personal dining experience with warm, traditional decor."
+  },
+  {
+   "title": "Collection",
+   "text": "Call 01473 716007 to place your order for collection."
+  },
+  {
+   "title": "Cocktails & drinks",
+   "text": "A full cocktail menu alongside the food."
+  },
+  {
+   "title": "Kids' half portions",
+   "text": "Most items are available for children as a half portion at 50% off."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Ottoman by Brightfront Studio, using information from their current website.",
+ "preview_for": "Ottoman",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}
