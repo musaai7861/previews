@@ -1,0 +1,36 @@
+{
+ "name": "Keram",
+ "trade": "Restaurant",
+ "town": "Norwich",
+ "phone": "01603 666601",
+ "email": "info@keramrestaurant.co.uk",
+ "address": "41 Magdalen Street, Norwich NR3 1LQ",
+ "tagline": "Authentic South Indian cuisine in Norwich",
+ "intro": "From the land of coconuts to the heart of Norwich City: authentic Indian cuisine, especially South Indian dishes, near the Cathedral.",
+ "about": "We take pride in being a one-of-a-kind South Indian restaurant in Norfolk, taking your taste buds on a journey through the diverse flavours and aromas of our dishes.",
+ "accent": "#cf2e2e",
+ "services": [
+  {
+   "title": "Eat in",
+   "text": "Authentic South Indian dishes in the heart of Norwich City Centre."
+  },
+  {
+   "title": "Order online",
+   "text": "Order your favourite dishes to enjoy at home."
+  },
+  {
+   "title": "Party catering",
+   "text": "Birthdays, weddings and corporate gatherings, catered with South Indian flavours."
+  },
+  {
+   "title": "Christmas special menu",
+   "text": "A special menu for the festive season."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Keram by Brightfront Studio, using information from their current website.",
+ "preview_for": "Keram",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}

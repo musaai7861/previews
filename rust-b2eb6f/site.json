@@ -1,0 +1,38 @@
+{
+ "name": "Cafe Rust",
+ "trade": "Cafe",
+ "town": "Brighton",
+ "phone": "01273 933795",
+ "email": "prestonroad@caferust.com",
+ "address": "50 Preston Road, Brighton BN1 4QF",
+ "tagline": "Fresh local food on London Road, Brighton",
+ "intro": "Fresh local produce, a pretty flint-walled garden and a cosy cellar for private hire, in Brighton's London Road neighbourhood.",
+ "about": "Fresh pasties from Coburn & Baker every day; all breakfasts, cakes, salads and specials are made in house by our chefs, with Red Roaster organic coffee roasted in Kemptown.",
+ "accent": "#9a4a1f",
+ "services": [
+  {
+   "title": "Breakfasts",
+   "text": "All breakfasts made in house."
+  },
+  {
+   "title": "Cakes, salads & specials",
+   "text": "Made in house by our chefs, alongside fresh daily pasties."
+  },
+  {
+   "title": "Red Roaster coffee",
+   "text": "Organic coffee, roasted locally in Kemptown."
+  },
+  {
+   "title": "The Cellar",
+   "text": "A cosy private event space for gatherings and small weddings."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday to Sunday: 9am–4pm"
+ ],
+ "company_line": "Free preview made for Rust by Brightfront Studio, using information from their current website.",
+ "preview_for": "Rust",
+ "cta2": "View menu",
+ "cta2_short": "Menu"
+}

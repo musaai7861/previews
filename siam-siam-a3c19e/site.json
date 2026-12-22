@@ -1,0 +1,39 @@
+{
+ "name": "Siam Siam",
+ "trade": "Restaurant",
+ "town": "Brighton",
+ "phone": "01273 757424",
+ "email": "siamsiam@hotmail.co.uk",
+ "address": "74 Preston Street, Brighton BN1 2HG",
+ "tagline": "Authentic Thai food in Brighton",
+ "intro": "Siam Siam is a cosy, family-run Brighton restaurant serving authentic Thai dishes inspired by home cooking, made with quality local and Thai ingredients.",
+ "about": "Perfect for date nights, drinks with friends, or simply enjoying true Thai flavours.",
+ "accent": "#8a1c2b",
+ "services": [
+  {
+   "title": "Book a table",
+   "text": "Reserve a table online or make an enquiry."
+  },
+  {
+   "title": "Lunch menu",
+   "text": "Thai lunch dishes from 12:00 to 15:00."
+  },
+  {
+   "title": "Order online",
+   "text": "Order your Thai favourites to enjoy at home."
+  },
+  {
+   "title": "Date nights & friends",
+   "text": "A cosy spot for date nights and drinks with friends."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Wednesday to Monday: 12:00–15:00 & 17:00–23:00",
+  "Tuesday: closed"
+ ],
+ "company_line": "Free preview made for Siam Siam by Brightfront Studio, using information from their current website.",
+ "preview_for": "Siam Siam",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}
