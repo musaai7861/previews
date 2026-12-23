@@ -1,0 +1,36 @@
+{
+ "name": "Formosan Tea Bar",
+ "trade": "Bubble tea bar",
+ "town": "Oxford",
+ "phone": "01865 200911",
+ "email": "oxford@formosan.co.uk",
+ "address": "128A High Street, Oxford OX1 4DF",
+ "tagline": "Authentic Taiwanese bubble tea in Oxford",
+ "intro": "An independent tea bar, established in Oxford in 2012 by a local Taiwanese entrepreneur. Healthy, authentic bubble tea, with every cup made to perfection.",
+ "about": "We carefully source all of our tea leaves directly from Taiwan. Based on the Chinese tea ceremony developed over thousands of years, our meticulous brewing process brings out a finely balanced taste.",
+ "accent": "#4f7f7a",
+ "services": [
+  {
+   "title": "Bubble tea",
+   "text": "A handful of expertly chosen teas, on their own or shaken with fresh organic milk, finest honey or fresh lemon juice."
+  },
+  {
+   "title": "Kombucha on tap",
+   "text": "Kombucha on tap at our Oxford tea bar."
+  },
+  {
+   "title": "Online store",
+   "text": "Order from our online store."
+  },
+  {
+   "title": "e-Gift cards",
+   "text": "Send a gift card to a fellow tea lover."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Formosan Tea Bar by Brightfront Studio, using information from their current website.",
+ "preview_for": "Formosan Tea Bar",
+ "cta2": "View menu",
+ "cta2_short": "Menu"
+}
