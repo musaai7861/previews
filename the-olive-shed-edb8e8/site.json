@@ -1,0 +1,38 @@
+{
+ "name": "The Olive Shed",
+ "trade": "Restaurant",
+ "town": "Bristol",
+ "phone": "0117 929 1960",
+ "email": "info@theoliveshed.com",
+ "address": "Princes Wharf, Bristol BS1 4RN",
+ "tagline": "Great tapas, great drinks & great harbour views",
+ "intro": "Mediterranean style service on Princes Wharf, Bristol.",
+ "about": "The place to enjoy great tapas, great drinks and great harbour views. We are closed for our winter break and look forward to welcoming you in 2027.",
+ "accent": "#55652b",
+ "services": [
+  {
+   "title": "Tapas",
+   "text": "Tapas with Mediterranean style service."
+  },
+  {
+   "title": "Drinks",
+   "text": "Great drinks by the harbour."
+  },
+  {
+   "title": "Harbour views",
+   "text": "Right on Princes Wharf in Bristol."
+  },
+  {
+   "title": "Christmas menus",
+   "text": "Christmas and feasting menus in season."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "19 December – March 2027 | Closed for winter break"
+ ],
+ "company_line": "Free preview made for The Olive Shed by Brightfront Studio, using information from their current website.",
+ "preview_for": "The Olive Shed",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}

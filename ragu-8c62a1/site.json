@@ -1,0 +1,40 @@
+{
+ "name": "Ragù",
+ "trade": "Restaurant",
+ "town": "Bristol",
+ "phone": "0117 911 0218",
+ "email": "info@ragurestaurant.com",
+ "address": "Unit 25, Cargo 2, Museum Street, Wapping Wharf, Bristol BS1 6ZA",
+ "tagline": "Italian sharing plates in Wapping Wharf",
+ "intro": "A small and welcoming Italian restaurant in Bristol, focused on quality ingredients, prepared simply, with love.",
+ "about": "Ragù is a small and welcoming sharing plates Italian restaurant in Wapping Wharf, Bristol. We look forward to welcoming you soon.",
+ "accent": "#8c2f1b",
+ "services": [
+  {
+   "title": "Sharing plates",
+   "text": "Italian dishes made with quality ingredients, prepared simply."
+  },
+  {
+   "title": "Groups & private hire",
+   "text": "Festivities, group bookings and private hire."
+  },
+  {
+   "title": "Gift vouchers",
+   "text": "Treat someone to a meal at Ragù."
+  },
+  {
+   "title": "Disabled access",
+   "text": "A lift and disabled toilets at the Cargo 1 & 2 units."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday | 5 – 11pm",
+  "Tuesday – Thursday | 12 – 3pm & 5 – 11pm",
+  "Friday & Saturday | 12 – 11pm"
+ ],
+ "company_line": "Free preview made for Ragù by Brightfront Studio, using information from their current website.",
+ "preview_for": "Ragù",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}

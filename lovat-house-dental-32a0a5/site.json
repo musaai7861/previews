@@ -1,0 +1,39 @@
+{
+ "name": "Lovat House Dental",
+ "trade": "Dental practice",
+ "town": "Cheltenham",
+ "phone": "01242 522841",
+ "email": "reception@lovathousedental.co.uk",
+ "address": "32 Christ Church Road, Cheltenham GL50 2PL",
+ "tagline": "Family and specialist dentistry in Cheltenham",
+ "intro": "High quality family and specialist dentistry under one roof. Always delighted to welcome new patients.",
+ "about": "Lovat House is an independent practice owned by the principal dental surgeons, brothers James and Andrew Barber, providing bespoke and personalised quality care.",
+ "accent": "#005b88",
+ "services": [
+  {
+   "title": "General dentistry",
+   "text": "Routine and preventative care for patients of all ages."
+  },
+  {
+   "title": "Dental implants",
+   "text": "From a single missing tooth to a full set."
+  },
+  {
+   "title": "Invisalign",
+   "text": "Invisible braces to straighten crooked teeth."
+  },
+  {
+   "title": "Cosmetic dentistry",
+   "text": "Veneers, crowns and tooth whitening."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday – Friday | 8:30am – 5pm",
+  "Saturday & Sunday | Closed"
+ ],
+ "company_line": "Free preview made for Lovat House Dental by Brightfront Studio, using information from their current website.",
+ "preview_for": "Lovat House Dental",
+ "cta2": "Book an appointment",
+ "cta2_short": "Book"
+}
