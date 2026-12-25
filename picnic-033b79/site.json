@@ -1,0 +1,40 @@
+{
+ "name": "Picnic",
+ "trade": "Cafe",
+ "town": "Bath",
+ "phone": "",
+ "email": "hello@picniccoffee.co.uk",
+ "address": "9 Saracen Street, Bath BA1 5BR",
+ "tagline": "Good coffee made simple",
+ "intro": "A speciality coffee shop on Saracen Street in Bath, with a full selection of coffees, a range of brew methods and homemade food.",
+ "about": "This is our coffee heaven. Speciality sets the standard for everything we do: a lovingly prepared, great tasting product, locally sourced, free-range and traceable.",
+ "accent": "#9a4a1f",
+ "services": [
+  {
+   "title": "Speciality coffee",
+   "text": "A full selection of coffees and a range of brew methods."
+  },
+  {
+   "title": "Handmade food",
+   "text": "Delicious homemade food to go with your coffee."
+  },
+  {
+   "title": "Coffee and tea to take home",
+   "text": "Coffee and loose leaf tea from our shop."
+  },
+  {
+   "title": "Events",
+   "text": "We can host for you, outside normal hours."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday – Friday | 8am – 4.30pm",
+  "Saturday | 8.30am – 5pm",
+  "Sunday | 9am – 4pm"
+ ],
+ "company_line": "Free preview made for Picnic by Brightfront Studio, using information from their current website.",
+ "preview_for": "Picnic",
+ "cta2": "Say hello",
+ "cta2_short": "Say hello"
+}
