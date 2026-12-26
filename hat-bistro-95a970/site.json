@@ -1,0 +1,36 @@
+{
+ "name": "Hat Bistro",
+ "trade": "Restaurant",
+ "town": "Bristol",
+ "phone": "0117 239 2472",
+ "email": "info@hatbistro.co.uk",
+ "address": "5 Denmark Street, Bristol BS1 5DQ",
+ "tagline": "Greek restaurant near the Hippodrome",
+ "intro": "A family-owned Greek restaurant on Denmark Street, serving authentic Mediterranean cuisine in a cozy and intimate setting.",
+ "about": "Hat Bistro celebrates Greece's vibrant culinary culture. It's a very small restaurant, so booking is always advised.",
+ "accent": "#b8450f",
+ "services": [
+  {
+   "title": "Greek food",
+   "text": "Homemade traditional dishes such as moussaka, dolmades and souvlaki."
+  },
+  {
+   "title": "Greek wines",
+   "text": "A selection of Greek wines."
+  },
+  {
+   "title": "Pre and after theatre",
+   "text": "10% off your food bill with your Hippodrome tickets (special days excluded)."
+  },
+  {
+   "title": "Reservations",
+   "text": "Booking is always advised. Groups of 5 or more pay a deposit."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Hat Bistro by Brightfront Studio, using information from their current website.",
+ "preview_for": "Hat Bistro",
+ "cta2": "Book a table",
+ "cta2_short": "Book"
+}

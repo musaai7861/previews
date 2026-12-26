@@ -1,0 +1,39 @@
+{
+ "name": "Doh'hut",
+ "trade": "Cafe",
+ "town": "Leeds",
+ "phone": "",
+ "email": "leeds@dohhut.com",
+ "address": "2 Trevelyan Square, Leeds LS1 6ED",
+ "tagline": "Nostalgic donuts, rolled by hand",
+ "intro": "Rolled by hand and fried fresh every morning in Trevelyan Square, Leeds. Light, airy donuts with classic nostalgic fillings.",
+ "about": "It started with a trestle table and donuts made in a parents' kitchen, then a gazebo, then a food trailer that travelled across the UK and Europe, was featured on This Morning and won the British Street Food Awards.",
+ "accent": "#8a4a1c",
+ "services": [
+  {
+   "title": "Donuts",
+   "text": "Hand-rolled and fried fresh every morning."
+  },
+  {
+   "title": "Coffee",
+   "text": "Coffee to go with your donuts."
+  },
+  {
+   "title": "Weddings and corporate",
+   "text": "Donuts for weddings and corporate events."
+  },
+  {
+   "title": "Pre-order",
+   "text": "We sometimes sell out early, so pre-order to guarantee your donuts."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday – Saturday | 8am – 6pm",
+  "Sunday | 10am – 6pm"
+ ],
+ "company_line": "Free preview made for Doh'hut by Brightfront Studio, using information from their current website.",
+ "preview_for": "Doh'hut",
+ "cta2": "Pre-order now",
+ "cta2_short": "Pre-order"
+}

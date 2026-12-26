@@ -1,0 +1,40 @@
+{
+ "name": "Lunita Pasteleria",
+ "trade": "Cafe",
+ "town": "Bristol",
+ "phone": "",
+ "email": "info@lunitapasteleria.com",
+ "address": "332 Gloucester Road, Bristol BS7 8TJ",
+ "tagline": "Argentine bakery and brunch cafe",
+ "intro": "Facturas, medialunas, alfajores and dulce de leche pastries baked in-house on Gloucester Road, plus empanadas, chipa, brunch and speciality coffee. Dogs welcome.",
+ "about": "Lunita was founded by Fabiana in 2019. She has been a professional pastry chef since 2016, and wants you to have authentic Argentine facturas and cakes for your own family gatherings.",
+ "accent": "#33757c",
+ "services": [
+  {
+   "title": "Facturas",
+   "text": "Laminated brioche dough infused with lemon, honey and vanilla, with fillings such as vanilla and dulce de leche."
+  },
+  {
+   "title": "Celebration cakes",
+   "text": "A selection of celebration cakes to choose from."
+  },
+  {
+   "title": "Brunch and coffee",
+   "text": "A small brunch menu with speciality coffee."
+  },
+  {
+   "title": "Events and catering",
+   "text": "Weddings, birthdays, hen dos and afternoon teas, plus corporate and office catering."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Wednesday – Friday | 8:30am – 3pm",
+  "Saturday – Sunday | 9am – 3pm",
+  "Monday – Tuesday | Closed"
+ ],
+ "company_line": "Free preview made for Lunita Pasteleria by Brightfront Studio, using information from their current website.",
+ "preview_for": "Lunita Pasteleria",
+ "cta2": "Order a cake",
+ "cta2_short": "Order"
+}
