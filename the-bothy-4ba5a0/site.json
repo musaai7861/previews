@@ -1,0 +1,36 @@
+{
+ "name": "The Bothy",
+ "trade": "Cafe",
+ "town": "Shipley",
+ "phone": "01274 581006",
+ "email": "tom@thebothyshipley.co.uk",
+ "address": "53-55 Otley Road, Shipley BD18 3PY",
+ "tagline": "Coffee, brunch and lunch in the heart of Shipley",
+ "intro": "Great food, great coffee and warm hospitality, tucked away in the heart of Shipley since 2020.",
+ "about": "A warm, welcoming place to pause and unwind. Settle in a cosy corner or a sunny window and enjoy a good cup of coffee in simple, homely comfort.",
+ "accent": "#1f5673",
+ "services": [
+  {
+   "title": "Coffee",
+   "text": "Our signature three-bean blend, smooth and rich."
+  },
+  {
+   "title": "Brunch and lunch",
+   "text": "Made with locally sourced produce, including Binns of Saltaire sausages."
+  },
+  {
+   "title": "Takeaway",
+   "text": "Call to pre-order your lunch and we will have it ready."
+  },
+  {
+   "title": "External catering",
+   "text": "From office lunches to special celebrations."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for The Bothy by Brightfront Studio, using information from their current website.",
+ "preview_for": "The Bothy",
+ "cta2": "View menu",
+ "cta2_short": "Menu"
+}

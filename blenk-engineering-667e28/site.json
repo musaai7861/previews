@@ -1,0 +1,36 @@
+{
+ "name": "Blenk Engineering",
+ "trade": "Garage",
+ "town": "York",
+ "phone": "01904 334000",
+ "email": "service@blenkengineering.co.uk",
+ "address": "Millfield Lane, York YO26 6PB",
+ "tagline": "Family-run garage in York for MOTs, servicing and repairs",
+ "intro": "Tyres, exhausts, brakes, clutches, cambelts, MOTs and much more, from a friendly family-run garage.",
+ "about": "Blenk Engineering Ltd was established in 1996. Owner and senior technician Marc Blenkinsop has over 35 years of experience in the motor trade.",
+ "accent": "#2750a4",
+ "services": [
+  {
+   "title": "MOT and servicing",
+   "text": "MOTs and full services, including oil and filter."
+  },
+  {
+   "title": "Brakes",
+   "text": "If you have any concerns about your brakes, book in."
+  },
+  {
+   "title": "Timing belts",
+   "text": "Timing belt and chain checks, repairs and replacement."
+  },
+  {
+   "title": "Air conditioning",
+   "text": "We check the efficiency of your air conditioning system."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Blenk Engineering by Brightfront Studio, using information from their current website.",
+ "preview_for": "Blenk Engineering",
+ "cta2": "Book in",
+ "cta2_short": "Book"
+}

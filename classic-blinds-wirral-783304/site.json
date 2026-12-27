@@ -1,0 +1,36 @@
+{
+ "name": "Classic Blinds Wirral",
+ "trade": "Blinds",
+ "town": "Wirral",
+ "phone": "0151 645 3033",
+ "email": "classicblindswirral@yahoo.com",
+ "address": "70 Price Street, CH41 3QZ",
+ "tagline": "Made and fitted blinds on the Wirral",
+ "intro": "A family-run business offering high quality blinds, with free measuring and fitting.",
+ "about": "Free no obligation quotations, with weekend and evening appointments available.",
+ "accent": "#2f5d62",
+ "services": [
+  {
+   "title": "Roller blinds",
+   "text": "Free measuring and fitting."
+  },
+  {
+   "title": "Venetian blinds",
+   "text": "Free measuring and fitting."
+  },
+  {
+   "title": "Vertical blinds",
+   "text": "Free measuring and fitting."
+  },
+  {
+   "title": "Conservatory and Velux blinds",
+   "text": "Free measuring and fitting."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Classic Blinds Wirral by Brightfront Studio, using information from their current website.",
+ "preview_for": "Classic Blinds Wirral",
+ "cta2": "Get a free quote",
+ "cta2_short": "Free quote"
+}
