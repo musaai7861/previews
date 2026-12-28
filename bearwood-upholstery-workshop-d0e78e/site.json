@@ -1,0 +1,36 @@
+{
+ "name": "Bearwood Upholstery Workshop",
+ "trade": "Upholsterer",
+ "town": "Bearwood",
+ "phone": "0121 429 8634",
+ "email": "info@bearwoodupholstery.com",
+ "address": "289 Bearwood Road, Smethwick, B66 4DR",
+ "tagline": "Love your furniture again",
+ "intro": "Over 30 years' experience in upholstery. No job too big or too small, domestic or contract.",
+ "about": "Free home quotations, free collection and delivery, and all work guaranteed. Come into the store, email or call to talk through your ideas for any piece of furniture.",
+ "accent": "#7a2e3a",
+ "services": [
+  {
+   "title": "Re-upholstery",
+   "text": "A complete upholstery service, domestic or contract."
+  },
+  {
+   "title": "Antique and modern restoration",
+   "text": "Including spring repairs, new foam and interior fillings."
+  },
+  {
+   "title": "Loose covers",
+   "text": "Fully tailored, in a wide range of quality fabrics."
+  },
+  {
+   "title": "Dining chairs re-covered",
+   "text": "Choose from a wide range of quality fabrics."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Bearwood Upholstery Workshop by Brightfront Studio, using information from their current website.",
+ "preview_for": "Bearwood Upholstery Workshop",
+ "cta2": "Get a free quote",
+ "cta2_short": "Free quote"
+}

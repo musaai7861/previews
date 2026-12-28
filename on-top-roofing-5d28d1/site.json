@@ -1,0 +1,36 @@
+{
+ "name": "On Top Roofing",
+ "trade": "Roofer",
+ "town": "York",
+ "phone": "07398 219982",
+ "email": "ontoproofingyork@gmail.com",
+ "address": "139 Albermarle Road, York, YO23 1HD",
+ "tagline": "Pitched, slate and flat roofing in York",
+ "intro": "Insured and experienced roofers for new roofs, repairs and maintenance.",
+ "about": "We've worked on Castle Howard's courtyard entrance, the lead roof at Bettys and the Galtres Centre in Easingwold.",
+ "accent": "#1f4e79",
+ "services": [
+  {
+   "title": "Tiled roofs",
+   "text": "Pitched roofing in concrete and clay tiles: new roofs, repairs and maintenance."
+  },
+  {
+   "title": "Slate and heritage roofing",
+   "text": "Specialist slating for listed buildings and heritage works."
+  },
+  {
+   "title": "GRP fibreglass flat roofs",
+   "text": "Waterproof with no seams, cut to suit the shape of the roof."
+  },
+  {
+   "title": "Lead work",
+   "text": "Lead work for all kinds of architectural projects."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for On Top Roofing by Brightfront Studio, using information from their current website.",
+ "preview_for": "On Top Roofing",
+ "cta2": "Get in touch",
+ "cta2_short": "Contact"
+}

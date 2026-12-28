@@ -1,0 +1,36 @@
+{
+ "name": "The Guitar School",
+ "trade": "Guitar school",
+ "town": "Bearwood",
+ "phone": "0121 429 7446",
+ "email": "info@guitarschool.co.uk",
+ "address": "51A St Mary's Road, Bearwood, B67 5DH",
+ "tagline": "Guitar lessons in Bearwood for all ages and abilities",
+ "intro": "Professionally qualified and experienced teachers. Complete beginners are welcome, and so is anyone who has been playing for some time.",
+ "about": "Children are especially welcome. Parking is possible directly outside the School, and we're easy to reach from Junction 3 of the M5.",
+ "accent": "#8a4b1f",
+ "services": [
+  {
+   "title": "Classical and Spanish guitar",
+   "text": "Lessons for students of all ages and abilities."
+  },
+  {
+   "title": "Electric and rock guitar",
+   "text": "Lessons for students of all ages and abilities."
+  },
+  {
+   "title": "Guitar examinations",
+   "text": "Tuition from professionally qualified staff."
+  },
+  {
+   "title": "Guitars for sale",
+   "text": "Guitars available to purchase at the School."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for The Guitar School by Brightfront Studio, using information from their current website.",
+ "preview_for": "The Guitar School",
+ "cta2": "Ask about lessons",
+ "cta2_short": "Ask us"
+}
