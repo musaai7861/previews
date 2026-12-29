@@ -1,0 +1,40 @@
+{
+ "name": "S Taylor & Sons",
+ "trade": "Glass and glazing",
+ "town": "Stockport",
+ "phone": "0161 947 4800",
+ "email": "sales@taylorsglass.co.uk",
+ "address": "Reddish, Stockport",
+ "tagline": "Family-run glass and glazing in Stockport since 1910",
+ "intro": "A longstanding family business offering bespoke glass, mirrors, splashbacks and leaded lights for homes and businesses.",
+ "about": "We deliver to Reddish, Stockport, Heaton Mersey, Heaton Chapel, Wilmslow, Macclesfield and a 20 mile radius around Stockport, and travel further for larger commissions.",
+ "accent": "#202a5b",
+ "services": [
+  {
+   "title": "Glass",
+   "text": "Float, obscured and fire resistant glass, plus double glazed units."
+  },
+  {
+   "title": "Mirrors",
+   "text": "Any type of mirror, with custom fitting, framing and resilvering."
+  },
+  {
+   "title": "Splashbacks",
+   "text": "For kitchens, bathrooms, shower walls and counter fronts."
+  },
+  {
+   "title": "Leaded lights and etching",
+   "text": "Leaded windows, acid etching, sandblasting and hand bevelling."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday to Thursday 8.15am - 5pm",
+  "Friday 8.00am - 5pm",
+  "Saturday closed"
+ ],
+ "company_line": "Free preview made for S Taylor & Sons by Brightfront Studio, using information from their current website.",
+ "preview_for": "S Taylor & Sons",
+ "cta2": "Ask for a quote",
+ "cta2_short": "Quote"
+}

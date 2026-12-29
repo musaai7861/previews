@@ -1,0 +1,38 @@
+{
+ "name": "Kessington Dental Practice",
+ "trade": "Dental practice",
+ "town": "Bearsden",
+ "phone": "0141 942 5222",
+ "email": "kessington53info@gmail.com",
+ "address": "53 Milngavie Road, Bearsden, Glasgow G61 2DW",
+ "tagline": "NHS and private dental care in Bearsden",
+ "intro": "A relaxed practice on Milngavie Road where patients receive quality clinical care from friendly staff in modern surgeries.",
+ "about": "We offer full NHS and private care to all. We will discuss treatments, costs and options so you can make an informed choice.",
+ "accent": "#0f5c7a",
+ "services": [
+  {
+   "title": "NHS and private care",
+   "text": "From a dental examination to dental cosmetics."
+  },
+  {
+   "title": "Cosmetic dentistry",
+   "text": "Veneers, bridges, crowns and white fillings."
+  },
+  {
+   "title": "Tooth whitening",
+   "text": "Take-home whitening with custom made trays."
+  },
+  {
+   "title": "Children's first visit",
+   "text": "A friendly first visit to the dentist."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday to Friday"
+ ],
+ "company_line": "Free preview made for Kessington Dental Practice by Brightfront Studio, using information from their current website.",
+ "preview_for": "Kessington Dental Practice",
+ "cta2": "Book an appointment",
+ "cta2_short": "Book"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Leith Domestic Appliance Repairs",
+ "trade": "Appliance repairs",
+ "town": "Edinburgh",
+ "phone": "07846 657603",
+ "email": "williamwallace@leithdomestics.co.uk",
+ "address": "Mitchell House, 5 Mitchell Street, Edinburgh EH6 7BD",
+ "tagline": "Domestic appliance repairs across Edinburgh and the Lothians",
+ "intro": "We service, repair and install all makes and models of domestic appliances, often with next-day appointments.",
+ "about": "We work for homeowners, tenants and property management companies. Fixed labour charge, free estimates and no call-out charge.",
+ "accent": "#003399",
+ "services": [
+  {
+   "title": "Washing machines and dryers",
+   "text": "Repairs for all makes and models."
+  },
+  {
+   "title": "Fridge freezers",
+   "text": "Repairs for all makes and models."
+  },
+  {
+   "title": "Ovens and dishwashers",
+   "text": "Repairs for all makes and models."
+  },
+  {
+   "title": "Appliance installation",
+   "text": "Kitchen appliances installed in Edinburgh and the Lothians."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Leith Domestic Appliances by Brightfront Studio, using information from their current website.",
+ "preview_for": "Leith Domestic Appliances",
+ "cta2": "Book a repair",
+ "cta2_short": "Book"
+}
