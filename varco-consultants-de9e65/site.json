@@ -1,0 +1,36 @@
+{
+ "name": "Varco Consultants",
+ "trade": "Structural engineers, surveyors and architectural designers",
+ "town": "Barry",
+ "phone": "01446 735315",
+ "email": "info@varcoconsultants.com",
+ "address": "113 Park Crescent, Barry, Vale of Glamorgan CF62 6HE",
+ "tagline": "Structural engineering, surveying and architectural design",
+ "intro": "A family run property consultancy for residential, industrial and commercial clients across South Wales and beyond.",
+ "about": "Our team of Chartered Structural Engineers, Chartered Building Surveyors and Architectural Designers has over 50 years of combined experience. Regulated by RICS.",
+ "accent": "#0f6b6b",
+ "services": [
+  {
+   "title": "Architectural design",
+   "text": "Design concepts, 3D digital modelling, planning drawings and applications."
+  },
+  {
+   "title": "Structural engineering",
+   "text": "Structural engineering for residential, commercial and industrial projects."
+  },
+  {
+   "title": "Building surveying",
+   "text": "Advice on property condition, renovations and refurbishment."
+  },
+  {
+   "title": "Contract administration",
+   "text": "Contract administration for refurbishments and renovations."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Varco Consultants by Brightfront Studio, using information from their current website.",
+ "preview_for": "Varco Consultants",
+ "cta2": "Free initial call",
+ "cta2_short": "Free call"
+}

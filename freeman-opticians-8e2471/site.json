@@ -1,0 +1,36 @@
+{
+ "name": "Freeman Opticians",
+ "trade": "Independent optician",
+ "town": "Leeds",
+ "phone": "0113 256 4970",
+ "email": "enquiries@freemanopticians.co.uk",
+ "address": "18 Bramley Centre, Leeds LS13 2ET",
+ "tagline": "Independent eye care in Leeds for over forty years",
+ "intro": "A well established independent optical practice in the Bramley Centre, with a professional team for all your eye care needs.",
+ "about": "Freeman Opticians has been providing eye care in Leeds for over forty years. Our team of optometrists, dispensing opticians and assistants is dedicated to giving the best quality service.",
+ "accent": "#1f5f8b",
+ "services": [
+  {
+   "title": "Eye examinations",
+   "text": "Twenty to thirty minutes, with tests for your vision and eye health. Retinal photography is available."
+  },
+  {
+   "title": "Contact lenses",
+   "text": "Fitting and aftercare, from daily disposables to monthly and extended wear."
+  },
+  {
+   "title": "Spectacles",
+   "text": "Advice on lenses and frames, including thinner lenses, progressives and designer frames."
+  },
+  {
+   "title": "Sunglasses",
+   "text": "Any of our frames can be tinted to make a stylish pair of sunglasses."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Freeman Opticians by Brightfront Studio, using information from their current website.",
+ "preview_for": "Freeman Opticians",
+ "cta2": "Book an eye test",
+ "cta2_short": "Book"
+}

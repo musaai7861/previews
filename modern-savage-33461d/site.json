@@ -1,0 +1,36 @@
+{
+ "name": "Modern Savage",
+ "trade": "Tattoo studio and laser clinic",
+ "town": "Wakefield",
+ "phone": "01924 377885",
+ "email": "modernsavagetat2@gmail.com",
+ "address": "Unit 14 Westmorland House, Westmorland Street, Wakefield WF1 1QN",
+ "tagline": "Award winning tattoos and laser tattoo removal",
+ "intro": "Tattoo art and laser removal treatments in the heart of Wakefield's town centre, over two floors.",
+ "about": "The studio is set up with customers' comfort and privacy at the top of the list. Our artists cover a broad range of tattoo styles, and work mainly by appointment.",
+ "accent": "#8c1c1c",
+ "services": [
+  {
+   "title": "Custom tattoos",
+   "text": "A broad range of styles, including black and grey and realistic work."
+  },
+  {
+   "title": "Laser tattoo removal",
+   "text": "Q-Switched laser removal for tattoos of various sizes and colours, including red and green."
+  },
+  {
+   "title": "Fading for cover-ups",
+   "text": "Fade an old tattoo for a more successful cover-up."
+  },
+  {
+   "title": "IPL laser treatments",
+   "text": "Hair removal and skin rejuvenation."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Modern Savage by Brightfront Studio, using information from their current website.",
+ "preview_for": "Modern Savage",
+ "cta2": "Book a consultation",
+ "cta2_short": "Book"
+}
