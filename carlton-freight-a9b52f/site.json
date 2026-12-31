@@ -1,0 +1,36 @@
+{
+ "name": "Carlton Freight",
+ "trade": "International freight forwarders",
+ "town": "Liverpool",
+ "phone": "0151 707 1224",
+ "email": "enquiries@carltonfreight.com",
+ "address": "Carlton House, 20 Hornspit Lane, Liverpool L12 5LT",
+ "tagline": "International freight forwarding by sea, land or air",
+ "intro": "Independent, UK-based international freight forwarders, moving your goods door to door from Liverpool.",
+ "about": "Carlton Freight are independent international freight forwarders offering the full range of services associated with commercial freight logistics and transportation. Our extensive network of international forwarding agents combined with the latest technology enables us to offer a comprehensive yet personal service to all of our clients.",
+ "accent": "#14418b",
+ "services": [
+  {
+   "title": "Sea and air freight",
+   "text": "Imports and exports by sea, plus express air cargo."
+  },
+  {
+   "title": "Road haulage",
+   "text": "Road freight for imports and exports."
+  },
+  {
+   "title": "Customs brokerage",
+   "text": "Import and export customs, working to AEO accredited standards."
+  },
+  {
+   "title": "Storage and warehousing",
+   "text": "General storage and bonded warehousing."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for Carlton Freight by Brightfront Studio, using information from their current website.",
+ "preview_for": "Carlton Freight",
+ "cta2": "Get a free quote",
+ "cta2_short": "Free quote"
+}

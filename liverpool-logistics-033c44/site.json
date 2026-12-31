@@ -1,0 +1,37 @@
+{
+ "name": "Liverpool Logistics",
+ "trade": "Commercial vehicle repairs",
+ "town": "Kirkby",
+ "phone": "0151 546 7890",
+ "email": "admin@liverpoollogistics.co.uk",
+ "address": "Kirkby Garage, Gale Road, Kirkby, Liverpool L33 7YB",
+ "tagline": "Commercial vehicle repairs, over 30 years experience",
+ "intro": "HGV maintenance, commercial vehicle and trailer repairs from Kirkby Garage: a single supplier for your commercial vehicle needs.",
+ "about": "Based in the North West, close to all motorway networks: the M57, M58, M62, A580 and Liverpool Docks.",
+ "accent": "#0f5f8c",
+ "services": [
+  {
+   "title": "MOT and vehicle maintenance",
+   "text": "HGV maintenance and HGV brake roller testing."
+  },
+  {
+   "title": "Body shop repairs",
+   "text": "Including total refurbishment and livery changes."
+  },
+  {
+   "title": "Mobile workshop support",
+   "text": "Workshop support that comes to you."
+  },
+  {
+   "title": "Vehicle recovery",
+   "text": "Recovery for commercial vehicles."
+  }
+ ],
+ "areas": [],
+ "hours": [
+  "Monday – Friday | 7am – 5pm",
+  "Saturday | 7am – 12pm"
+ ],
+ "company_line": "Free preview made for Liverpool Logistics by Brightfront Studio, using information from their current website.",
+ "preview_for": "Liverpool Logistics"
+}

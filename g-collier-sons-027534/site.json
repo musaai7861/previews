@@ -1,0 +1,36 @@
+{
+ "name": "G. Collier & Sons",
+ "trade": "Electrical contractors",
+ "town": "Kirkby",
+ "phone": "0151 549 1373",
+ "email": "office@gc-s.co.uk",
+ "address": "Kitling Road, Knowsley Business Park, Kirkby, Merseyside L34 9JA",
+ "tagline": "Electrical contractors with 24/7 breakdown cover",
+ "intro": "Electrical contractors and service engineers, providing 24/7 cover throughout the North West.",
+ "about": "Quality of service is our business culture. We employ fully qualified electricians and are experts in industrial and commercial electrical systems.",
+ "accent": "#993333",
+ "services": [
+  {
+   "title": "24/7 breakdown cover",
+   "text": "Fast response to electrical breakdowns, with a fleet of modern, fully equipped vehicles."
+  },
+  {
+   "title": "Control systems",
+   "text": "Design and manufacture of electrical control systems."
+  },
+  {
+   "title": "Certified testing",
+   "text": "Electrical testing, with certification provided."
+  },
+  {
+   "title": "Energy and data",
+   "text": "Energy monitoring and conservation, and data cable installation."
+  }
+ ],
+ "areas": [],
+ "hours": [],
+ "company_line": "Free preview made for G. Collier & Sons by Brightfront Studio, using information from their current website.",
+ "preview_for": "G. Collier & Sons",
+ "cta2": "Email us",
+ "cta2_short": "Email"
+}
